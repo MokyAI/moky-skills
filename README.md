@@ -2,7 +2,7 @@
 
 [English](README.en.md) | **中文**
 
-给 AI 助手（Claude Code、Codex、Cursor 等）用的 Moky 技能合集：免费部署、免费链接、管理、查找 AI 游戏，以及即将推出的图片 / 小说 / 视频生成游戏。每个技能都是标准的 Agent Skills 格式（`SKILL.md`）。
+给 AI 助手（Claude Code、Codex、Cursor 等）用的 Moky 技能合集：免费部署、免费链接、管理、查找 AI 游戏，以及即将推出的图片 / 小说 / 视频生成游戏。每个技能都是标准的 Agent Skills 格式（`SKILL.md`），**全部要先登录蒙奇大陆账号**：用户自己运行 `python3 moky.py token` 换令牌，只把令牌交给 AI 助手。
 
 ## 一次装好
 
@@ -20,7 +20,7 @@ curl -fsSL https://raw.githubusercontent.com/MokyAI/moky-skills/main/install.sh 
 | [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | 免费云部署：把游戏文件交给平台托管 | 是 |
 | [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | 免费链接：游戏留在你自己的网站上，接入平台 | 是 |
 | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | 管理我的游戏：状态、数据、更新、下架、官方接口 | 是 |
-| [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | 查找平台上的 AI 游戏 | 否 |
+| [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | 查找平台上的 AI 游戏 | 是 |
 | [moky-create-ai-games](https://github.com/MokyAI/moky-create-ai-games) | 图片 / 小说 / 视频生成游戏（即将推出） | 是 |
 | [moky-cli](https://github.com/MokyAI/moky-cli) | 所有技能共用的命令行工具 | — |
 | [moky-skills](https://github.com/MokyAI/moky-skills) | 全部技能合集，一次安装 | — |
