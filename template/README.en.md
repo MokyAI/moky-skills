@@ -40,13 +40,14 @@ python3 scripts/moky.py {{COMMAND}}
 
 - {{Platform rules that matter for this skill}}
 
-## The Moky skill family
+## The Moky skill family (build → check → publish → grow)
 
 | Repo | What it does |
 |---|---|
-| [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | Free cloud deploy |
-| [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | Link a game on your own site, free |
-| [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | Manage your games |
+| [moky-build-ai-games](https://github.com/MokyAI/moky-build-ai-games) | Build: requirements, starter template, pre-flight check |
+| [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | Publish: free cloud deploy |
+| [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | Publish: link a game on your own site, free |
+| [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | Grow: status, review, reports, updates, take-down |
 | [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | Find AI games |
 | [moky-skills](https://github.com/MokyAI/moky-skills) | Every skill in one place |
 

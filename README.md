@@ -8,6 +8,7 @@ Moky（蒙奇大陆）是一个免费的 AI 游戏平台：用 AI 做出来的�
 
 | 仓库 | 技能名 | 做什么 | 状态 |
 |---|---|---|---|
+| [moky-build-ai-games](https://github.com/MokyAI/moky-build-ai-games) | `moky-build` | 开发：规范、起步模板、发布前自检 | 可用 |
 | [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | `moky-deploy` | 免费云部署：把游戏文件交给平台托管，拿到可分享的游戏地址 | 可用 |
 | [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | `moky-link` | 免费链接：游戏留在你自己的网站上，不改代码接入平台 | 可用 |
 | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | `moky-manage` | 管理我的游戏：状态、审核进度、每日数据、更新、下架 | 可用 |
@@ -15,6 +16,12 @@ Moky（蒙奇大陆）是一个免费的 AI 游戏平台：用 AI 做出来的�
 | [moky-create-ai-games](https://github.com/MokyAI/moky-create-ai-games) | `moky-create` | 图片 / 小说 / 视频生成游戏（精简版 / 普通版 / 3A） | 即将推出 |
 
 单独入口：[小说生成游戏](https://github.com/MokyAI/moky-novel-to-game) · [图片生成游戏](https://github.com/MokyAI/moky-image-to-game) · [视频生成游戏](https://github.com/MokyAI/moky-video-to-game) · 命令行工具 [moky-cli](https://github.com/MokyAI/moky-cli)
+
+## 从开发到运营，一条龙
+
+1. **开发**（moky-build）：照规范做，或者从起步模板开始；`preflight` 本地自检。
+2. **发布**（moky-deploy ／ moky-link）：免费云部署，或者链接你网站上的游戏。
+3. **运营**（moky-manage）：`report` 看本周 vs 上周、审核进度和下一步建议；改好再发一版，下周再看报告。
 
 ## 一次装好
 

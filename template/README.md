@@ -40,13 +40,14 @@ python3 scripts/moky.py {{COMMAND}}
 
 - {{这个技能相关的平台规则，例如：私有 → 满 20 位玩家 → 审核 → 公开}}
 
-## Moky 技能家族
+## Moky 技能家族（开发 → 检查 → 发布 → 运营）
 
 | 仓库 | 做什么 |
 |---|---|
-| [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | 免费云部署 |
-| [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | 免费链接你网站上的游戏 |
-| [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | 管理我的游戏 |
+| [moky-build-ai-games](https://github.com/MokyAI/moky-build-ai-games) | 开发：规范、起步模板、发布前自检 |
+| [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | 发布：免费云部署 |
+| [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | 发布：免费链接你网站上的游戏 |
+| [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | 运营：状态、审核、运营报告、更新、下架 |
 | [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | 查找 AI 游戏 |
 | [moky-skills](https://github.com/MokyAI/moky-skills) | 全部技能合集 |
 
