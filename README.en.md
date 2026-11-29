@@ -10,7 +10,7 @@ Moky is a free platform for AI-made games: put the web game you built with AI on
 |---|---|---|---|
 | [moky-build-ai-games](https://github.com/MokyAI/moky-build-ai-games) | `moky-build` | Build — requirements, starter template, pre-flight check | Live |
 | [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | `moky-deploy` | Free cloud deploy — host your game's files on Moky and get a shareable link | Live |
-| [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | `moky-link` | Free link — keep the game on your own site, plug it into Moky without code changes | Live |
+| [moky-release-ai-games-free](https://github.com/MokyAI/moky-release-ai-games-free) | `moky-release` | Free link — keep the game on your own site, plug it into Moky without code changes | Live |
 | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | `moky-manage` | Manage your games — status, review, daily stats, updates, take-down | Live |
 | [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | `moky-find` | Find AI games by genre, keyword or popularity | Live |
 | [moky-create-ai-games](https://github.com/MokyAI/moky-create-ai-games) | `moky-create` | Image / novel / video to game (lite / standard / 3A) | Coming soon |
@@ -20,7 +20,7 @@ Dedicated pages: [novel to game](https://github.com/MokyAI/moky-novel-to-game) �
 ## From idea to players, end to end
 
 1. **Build** (moky-build): follow the rules or start from the template; run `preflight` locally.
-2. **Publish** (moky-deploy / moky-link): free cloud deploy, or link the game on your own site.
+2. **Publish** (moky-deploy / moky-release): free cloud deploy, or link the game on your own site.
 3. **Grow** (moky-manage): `report` shows this week vs last, review state and next steps; ship an update, read next week's report.
 
 ## Install everything
