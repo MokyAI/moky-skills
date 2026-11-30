@@ -13,9 +13,11 @@ Moky（蒙奇大陆）是一个免费的 AI 游戏平台：用 AI 做出来的�
 | [moky-release-ai-games-free](https://github.com/MokyAI/moky-release-ai-games-free) | `moky-release` | 免费链接：游戏留在你自己的网站上，不改代码接入平台 | 可用 |
 | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | `moky-manage` | 管理我的游戏：状态、审核进度、每日数据、更新、下架 | 可用 |
 | [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | `moky-find` | 查找平台上的 AI 游戏：按类型、关键词、热度 | 可用 |
-| [moky-create-ai-games](https://github.com/MokyAI/moky-create-ai-games) | `moky-create` | 图片 / 小说 / 视频生成游戏（精简版 / 普通版 / 3A） | 即将推出 |
+| [moky-image-to-game](https://github.com/MokyAI/moky-image-to-game) | `moky-image` | Image to AI game：图片生成可玩的 AI 游戏（精简版 / 普通版 / 3A） | 即将推出 |
+| [moky-video-to-game](https://github.com/MokyAI/moky-video-to-game) | `moky-video` | Video to AI game：视频生成可玩的 AI 游戏（精简版 / 普通版 / 3A） | 即将推出 |
+| [moky-novel-to-game](https://github.com/MokyAI/moky-novel-to-game) | `moky-novel` | Novel to AI game：小说生成可玩的 AI 游戏（精简版 / 普通版 / 3A） | 即将推出 |
 
-单独入口：[小说生成游戏](https://github.com/MokyAI/moky-novel-to-game) · [图片生成游戏](https://github.com/MokyAI/moky-image-to-game) · [视频生成游戏](https://github.com/MokyAI/moky-video-to-game) · 命令行工具 [moky-cli](https://github.com/MokyAI/moky-cli)
+命令行工具：[moky-cli](https://github.com/MokyAI/moky-cli)
 
 ## 从开发到运营，一条龙
 

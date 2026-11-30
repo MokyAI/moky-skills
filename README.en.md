@@ -13,9 +13,11 @@ Moky is a free platform for AI-made games: put the web game you built with AI on
 | [moky-release-ai-games-free](https://github.com/MokyAI/moky-release-ai-games-free) | `moky-release` | Free link — keep the game on your own site, plug it into Moky without code changes | Live |
 | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | `moky-manage` | Manage your games — status, review, daily stats, updates, take-down | Live |
 | [moky-find-ai-games](https://github.com/MokyAI/moky-find-ai-games) | `moky-find` | Find AI games by genre, keyword or popularity | Live |
-| [moky-create-ai-games](https://github.com/MokyAI/moky-create-ai-games) | `moky-create` | Image / novel / video to game (lite / standard / 3A) | Coming soon |
+| [moky-image-to-game](https://github.com/MokyAI/moky-image-to-game) | `moky-image` | Image to AI game: turn images into a playable AI game (lite / standard / 3A) | Coming soon |
+| [moky-video-to-game](https://github.com/MokyAI/moky-video-to-game) | `moky-video` | Video to AI game: turn a video into a playable AI game (lite / standard / 3A) | Coming soon |
+| [moky-novel-to-game](https://github.com/MokyAI/moky-novel-to-game) | `moky-novel` | Novel to AI game: turn a novel into a playable AI game (lite / standard / 3A) | Coming soon |
 
-Dedicated pages: [novel to game](https://github.com/MokyAI/moky-novel-to-game) · [image to game](https://github.com/MokyAI/moky-image-to-game) · [video to game](https://github.com/MokyAI/moky-video-to-game) · command-line tool [moky-cli](https://github.com/MokyAI/moky-cli)
+CLI: [moky-cli](https://github.com/MokyAI/moky-cli)
 
 ## From idea to players, end to end
 
